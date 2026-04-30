@@ -1,0 +1,16 @@
+body {
+    font-family: Arial;
+}
+
+header {
+    background: lightblue;
+    padding: 10px;
+}
+
+nav {
+    margin: 10px 0;
+}
+
+footer {
+    margin-top: 20px;
+}
